@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="520" viewBox="0 0 620 520">
+  <rect width="620" height="520" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="310" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#333333" text-anchor="middle" font-weight="bold">Project Nexus — GTM Strategy Framework</text>
+
+  <!-- Center circle -->
+  <circle cx="310" cy="265" r="82" fill="#1A1A2E" stroke="#0052CC" stroke-width="2.5"/>
+  <text x="310" y="255" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="white" text-anchor="middle" font-weight="bold">Project Nexus</text>
+  <text x="310" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#99AACC" text-anchor="middle">Walmart Smart</text>
+  <text x="310" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#99AACC" text-anchor="middle">Commerce</text>
+
+  <!-- TOP: Market Analysis (blue) -->
+  <rect x="190" y="55" width="240" height="72" rx="10" fill="#0052CC"/>
+  <text x="310" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="white" text-anchor="middle" font-weight="bold">Market Analysis</text>
+  <text x="310" y="103" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#CCE0FF" text-anchor="middle">Market sizing · Competitive landscape · Segmentation</text>
+  <!-- Arrow top box → center -->
+  <line x1="310" y1="127" x2="310" y2="181" stroke="#0052CC" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="305,178 310,190 315,178" fill="#0052CC"/>
+
+  <!-- RIGHT: Operations Strategy (green) -->
+  <rect x="452" y="205" width="155" height="120" rx="10" fill="#00875A"/>
+  <text x="529" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">Operations</text>
+  <text x="529" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">Strategy</text>
+  <text x="529" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#AAFFDD" text-anchor="middle">86 Drones · Routing</text>
+  <text x="529" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#AAFFDD" text-anchor="middle">FAA Part 107</text>
+  <!-- Arrow right box → center -->
+  <line x1="451" y1="265" x2="394" y2="265" stroke="#00875A" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="397,260 385,265 397,270" fill="#00875A"/>
+
+  <!-- BOTTOM: Financial Model (orange) -->
+  <rect x="190" y="388" width="240" height="72" rx="10" fill="#D04900"/>
+  <text x="310" y="417" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="white" text-anchor="middle" font-weight="bold">Financial Model</text>
+  <text x="310" y="436" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#FFD0B0" text-anchor="middle">$13.7M Rev · $5.28M CapEx · 18-mo BEP</text>
+  <!-- Arrow bottom box → center -->
+  <line x1="310" y1="387" x2="310" y2="349" stroke="#D04900" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="305,352 310,340 315,352" fill="#D04900"/>
+
+  <!-- LEFT: Risk Assessment (red/purple) -->
+  <rect x="13" y="205" width="155" height="120" rx="10" fill="#5243AA"/>
+  <text x="90" y="234" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">Risk</text>
+  <text x="90" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="white" text-anchor="middle" font-weight="bold">Assessment</text>
+  <text x="90" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#CCC8FF" text-anchor="middle">Regulatory · Weather</text>
+  <text x="90" y="288" font-family="Segoe UI, Arial, sans-serif" font-size="10" fill="#CCC8FF" text-anchor="middle">Adoption Sensitivity</text>
+  <!-- Arrow left box → center -->
+  <line x1="169" y1="265" x2="226" y2="265" stroke="#5243AA" stroke-width="2" stroke-dasharray="5,3"/>
+  <polygon points="223,260 235,265 223,270" fill="#5243AA"/>
+
+  <!-- Result badge -->
+  <rect x="190" y="478" width="240" height="30" rx="6" fill="#0052CC" opacity="0.1" stroke="#0052CC" stroke-width="1"/>
+  <text x="310" y="498" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#0052CC" text-anchor="middle" font-weight="bold">🥇 1st Place · Gies Case Competition · April 2026</text>
+</svg>
